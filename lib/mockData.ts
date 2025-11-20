@@ -1,0 +1,1 @@
+// This file has been removed - all mock data functionality has been eliminated

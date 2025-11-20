@@ -1,0 +1,58 @@
+SAMPLE CARD FEE ANALYSIS
+Generated: 2025-10-25T00:22:06.081Z
+
+═══════════════════════════════════════════════════════════════
+
+SUMMARY
+-------
+Total Cards: 50
+Average Annual Fee: $87.12
+
+ANNUAL FEE DISTRIBUTION
+-----------------------
+No Fee ($0):        6 cards (12.0%)
+Low ($1-$99):       44 cards (88.0%)
+Medium ($100-$199): 0 cards (0.0%)
+High ($200+):       0 cards (0.0%)
+
+TOP ISSUERS
+-----------
+American Express: 2 cards
+Alliant Credit Union: 1 cards
+Capital One: 1 cards
+Bank of America: 1 cards
+Vantage West Credit Union: 1 cards
+Pioneer Bank & Trust: 1 cards
+Pikes Peak Credit Union: 1 cards
+Philadelphia Federal Credit Union: 1 cards
+Pegasus Bank: 1 cards
+Peapack-Gladstone Bank: 1 cards
+
+CATEGORY DISTRIBUTION
+---------------------
+All: 4 cards
+Travel: 46 cards
+
+INSIGHTS
+--------
+• Most cards charge an annual fee
+• Most common issuer: American Express (2 cards)
+• No premium cards in sample
+
+API CALL COST
+-------------
+Category Fetches: 5 calls
+Detail Fetches:   50 calls
+Total API Calls:  55 calls
+
+CACHE STRATEGY RECOMMENDATION
+------------------------------
+If these 50 cards represent ~80% of user searches:
+• Per-search cost WITHOUT cache: 8-10 API calls
+• Per-search cost WITH cache: 1 API call (category only)
+• Savings per search: 7-9 API calls (70-90% reduction)
+• Annual capacity increase: 6-10x
+
+For 600,000 annual API limit:
+• Without cache: ~60,000-75,000 searches/year
+• With 50-card cache: ~400,000-600,000 searches/year

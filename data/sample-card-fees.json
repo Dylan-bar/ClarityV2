@@ -1,0 +1,402 @@
+[
+  {
+    "cardKey": "alliantcu-cashbackvisa",
+    "cardName": "Alliant Cashback Visa® Signature",
+    "annualFee": 0,
+    "cardIssuer": "Alliant Credit Union",
+    "earnMultiplier": 2.5,
+    "category": "All"
+  },
+  {
+    "cardKey": "amex-biz-bluebusinesscash",
+    "cardName": "Blue Business Cash™",
+    "annualFee": 0,
+    "cardIssuer": "American Express",
+    "earnMultiplier": 2,
+    "category": "All"
+  },
+  {
+    "cardKey": "capitalone-buypower",
+    "cardName": "BuyPower Card®",
+    "annualFee": 0,
+    "cardIssuer": "Capital One",
+    "earnMultiplier": 5,
+    "category": "All"
+  },
+  {
+    "cardKey": "amex-biz-bluebusinessplus",
+    "cardName": "Blue Business® Plus",
+    "annualFee": 0,
+    "cardIssuer": "American Express",
+    "earnMultiplier": 2,
+    "category": "All"
+  },
+  {
+    "cardKey": "boa-nyuaacustomizedcash",
+    "cardName": "NYUAA Customized Cash Rewards Credit Card",
+    "annualFee": 0,
+    "cardIssuer": "Bank of America",
+    "earnMultiplier": 3,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "vwcu-rewardsvisa",
+    "cardName": "Vantage West Connect Rewards Visa Signature",
+    "annualFee": 0,
+    "cardIssuer": "Vantage West Credit Union",
+    "earnMultiplier": 5,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "pioneerbanktrust-travel",
+    "cardName": "Pioneer Bank & Trust Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Pioneer Bank & Trust",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "pikespeakcu-travel",
+    "cardName": "Pikes Peak Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Pikes Peak Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "pfcu-travel",
+    "cardName": "Philadelphia Federal Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Philadelphia Federal Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "pegasusbank-travel",
+    "cardName": "Pegasus Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Pegasus Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "peapackgladstone-travel",
+    "cardName": "Peapack-Gladstone Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Peapack-Gladstone Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "parknationalbank-travel",
+    "cardName": "Park National Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Park National Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "oklahomaccu-travel",
+    "cardName": "Oklahoma Central Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Oklahoma Central Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "oceanfirstbank-travel",
+    "cardName": "OceanFirst Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "OceanFirst Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "numarkcu-travel",
+    "cardName": "NuMark Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "NuMark Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "northsidecommbank-travel",
+    "cardName": "Northside Community Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Northside Community Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "nodawayvalley-travel",
+    "cardName": "Nodaway Valley Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Nodaway Valley Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "nkbc-travel",
+    "cardName": "nbkc bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "nbkc bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "newburyportbank-travel",
+    "cardName": "Newburyport Bank Mastercard® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Newburyport Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "nbtbank-travel",
+    "cardName": "NBT Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "NBT Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "navigantcu-travel",
+    "cardName": "Navigant Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Navigant Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "mvbbank-travel",
+    "cardName": "MVB Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "MVB Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "mountainonebank-travel",
+    "cardName": "MountainOne Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "MountainOne Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "mitfcu-travel",
+    "cardName": "MIT Federal Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "MIT Federal Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "midpenn-travel",
+    "cardName": "Mid Penn Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Mid Penn Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "midlandstates-travel",
+    "cardName": "Midland States Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Midland States Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "middlesexsavingsbank-travel",
+    "cardName": "Middlesex Savings Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Middlesex Savings Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "merrimackvalleycu-travel",
+    "cardName": "Merrimack Valley Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Merrimack Valley Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "meriwestcu-travel",
+    "cardName": "Meriwest Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Meriwest Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "mechanicsbank-travel",
+    "cardName": "Mechanics Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Mechanics Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "lonestarnatbank-travel",
+    "cardName": "Lone Star National Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Lone Star National Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "libertysavingsbank-travel",
+    "cardName": "Liberty Savings Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Liberty Savings Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "libertybank-travel",
+    "cardName": "Liberty Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Liberty Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "lcnb-travel",
+    "cardName": "LCNB National Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "LCNB National Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "lakecitybank-travel",
+    "cardName": "Lake City Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Lake City Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "lafincu-travel",
+    "cardName": "LA Financial Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "LA Financial Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "kentuckyfarmers-travel",
+    "cardName": "Kentucky Farmers Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Kentucky Farmers Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "kennebunksavings-travel",
+    "cardName": "Kennebunk Savings Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Kennebunk Savings",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "johnsonfg-travel",
+    "cardName": "Johnson Financial Group Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Johnson Financial Group",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "ion-travel",
+    "cardName": "Ion Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Ion Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "intrust-travel",
+    "cardName": "INTRUST Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "INTRUST Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "buseybank-travel",
+    "cardName": "Busey Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Busey Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "buckeyestatebank-travel",
+    "cardName": "Buckeye State Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Buckeye State Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "broadwaybank-travel",
+    "cardName": "Broadway Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Broadway Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "bremerbank-travel",
+    "cardName": "Bremer Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Bremer Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "bok-travel",
+    "cardName": "BOK financial Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "BOK financial",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "berkshirebank-travel",
+    "cardName": "Berkshire Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Berkshire Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "bellbank-travel",
+    "cardName": "Bell Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Bell Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "beaconcu-travel",
+    "cardName": "Beacon Credit Union Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Beacon Credit Union",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  },
+  {
+    "cardKey": "banterra-travel",
+    "cardName": "Banterra Bank Visa® Travel Rewards+",
+    "annualFee": 99,
+    "cardIssuer": "Banterra Bank",
+    "earnMultiplier": 4,
+    "category": "Travel"
+  }
+]
